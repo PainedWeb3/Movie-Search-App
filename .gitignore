@@ -1,0 +1,8 @@
+# API key
+js/apikey.js
+
+# Common ignores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
